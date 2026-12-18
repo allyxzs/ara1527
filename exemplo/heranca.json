@@ -1,0 +1,9 @@
+{
+ "estateValue": 900000,
+ "debts": 60000,
+ "hasSpouse": true,
+ "children": 3,
+ "parentsAlive": 0,
+ "disposablePctToWill": 20,
+ "willBeneficiary": "Biblioteca do bairro"
+}
